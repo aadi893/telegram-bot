@@ -2,7 +2,7 @@ import requests
 import time
 import os
 
-TOKEN = os.getenv("TOKEN")
+TOKEN = os.getenv("8328718719:AAHNtOlc3OTGNXmTGk7bGjmZT7jx0ct1_SE")
 BASE_URL = f"https://api.telegram.org/bot{TOKEN}"
 
 def send_message(chat_id, text):
